@@ -1,5 +1,7 @@
 # Hey 👋 Soy Andrés
-
+<p align="center">
+  <img src="banner.png" alt="Banner de Andrés" />
+</p>
 💻 Estudiante de ingeniería de software  
 ⚡ Técnico de ensayos eléctricos  
 🚀 Construyendo proyectos para aprender y generar ingresos  
