@@ -1,6 +1,6 @@
 # Hey 👋 Soy Andrés
 <p align="center">
-  <img src="banner.png" alt="Banner de Andrés" />
+  <img src="Banner.png" alt="Banner de Andrés" />
 </p>
 💻 Estudiante de ingeniería de software  
 ⚡ Técnico de ensayos eléctricos  
